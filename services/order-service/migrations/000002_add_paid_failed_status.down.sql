@@ -1,0 +1,2 @@
+-- PostgreSQL tidak support drop enum value
+-- Down migration ini intentionally kosong
